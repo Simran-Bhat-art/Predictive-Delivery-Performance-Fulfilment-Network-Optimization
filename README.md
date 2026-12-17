@@ -90,9 +90,9 @@ data/               # Olist CSV files (not included)
 
 Python, pandas, NumPy, scikit-learn, LightGBM, SHAP, PuLP (CBC), Plotly, Matplotlib, Streamlit.
 
-## Authors
+## Author
 
-Vaishnavi Dhundale, Simran Bhat, Arya Pathak, Siddhesh Tandale, Geetanjali Yadav
+Simran Bhat
 Department of Artificial Intelligence and Data Science, BRACT's Vishwakarma Institute of Information Technology, Pune, India
 
 ## Data source
